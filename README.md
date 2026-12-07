@@ -1,8 +1,14 @@
 # 双边对账核销工具
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Lee2277-t/audit-reconciliation-desk?include_prereleases&label=release)](https://github.com/Lee2277-t/audit-reconciliation-desk/releases)
+[![Pages](https://img.shields.io/badge/Pages-%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%94%A8-2ea44f)](https://lee2277-t.github.io/audit-reconciliation-desk/)
+
 **应收、应付逐家核对净额。** 把两边的账放进来，按企业算出净额，再逐家看差异、导出底稿。
 
-**[下载 Windows x64 便携版](https://github.com/Lee2277-t/audit-reconciliation-desk/releases/download/v1.0.1/audit-recon-1.0.1-windows-x64-portable.exe)** · [用示例账表试一次](#用示例账表试一次) · [其他系统和安装版](https://github.com/Lee2277-t/audit-reconciliation-desk/releases/tag/v1.0.1)
+**[在线试用网页版](https://lee2277-t.github.io/audit-reconciliation-desk/)** · **[下载 Windows x64 便携版](https://github.com/Lee2277-t/audit-reconciliation-desk/releases/download/v1.0.1/audit-recon-1.0.1-windows-x64-portable.exe)** · [用示例账表试一次](#用示例账表试一次) · [其他系统和安装版](https://github.com/Lee2277-t/audit-reconciliation-desk/releases/tag/v1.0.1)
+
+![双边对账工具界面](docs/preview.png)
 
 数据全部在本机计算：**不上传、不联网**，关掉页面就不留底稿。表格和结果不经过任何服务器。
 
@@ -118,6 +124,9 @@ pnpm test           # = node tests/run-all.cjs
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。第三方组件许可见 [第三方许可.txt](第三方许可.txt)。
+
+更多离线小工具（审计、文档、系统）见 [awesome-lee2277](https://github.com/Lee2277-t/awesome-lee2277)。
+六个工具一次下齐：[审计工具包 v1.0](https://github.com/Lee2277-t/awesome-lee2277/releases/tag/v1.0-toolbox)。
 
 ---
 
