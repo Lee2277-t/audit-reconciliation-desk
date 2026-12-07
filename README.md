@@ -54,7 +54,7 @@
 
 ### 2. 桌面版（断网可用）
 
-从 [Releases](../../releases) 下载对应系统的安装包；没有安装包时也可以自己构建：
+从 [Releases](https://github.com/Lee2277-t/audit-reconciliation-desk/releases) 下载对应系统的安装包；没有安装包时也可以自己构建：
 
 ```bash
 pnpm install --frozen-lockfile
