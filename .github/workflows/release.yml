@@ -12,8 +12,6 @@ jobs:
       matrix:
         include:
           - { os: windows-latest, target: win, arch: x64 }
-          - { os: macos-latest, target: mac, arch: x64 }
-          - { os: ubuntu-22.04, target: linux, arch: x64 }
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

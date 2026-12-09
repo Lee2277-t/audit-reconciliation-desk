@@ -6,7 +6,7 @@
 
 **应收、应付逐家核对净额。** 把两边的账放进来，按企业算出净额，再逐家看差异、导出底稿。
 
-**[在线试用网页版](https://lee2277-t.github.io/audit-reconciliation-desk/)** · **[下载 Windows x64 便携版](https://github.com/Lee2277-t/audit-reconciliation-desk/releases/download/v1.0.1/audit-recon-1.0.1-windows-x64-portable.exe)** · [用示例账表试一次](#用示例账表试一次) · [其他系统和安装版](https://github.com/Lee2277-t/audit-reconciliation-desk/releases/tag/v1.0.1)
+**[在线试用网页版](https://lee2277-t.github.io/audit-reconciliation-desk/)** · **[下载 Windows x64 便携版](https://github.com/Lee2277-t/audit-reconciliation-desk/releases/download/v1.0.1/audit-recon-1.0.1-windows-x64-portable.exe)** · [用示例账表试一次](#用示例账表试一次) · [安装版与发布页](https://github.com/Lee2277-t/audit-reconciliation-desk/releases/tag/v1.0.1)
 
 ![双边对账工具界面](docs/preview.png)
 
@@ -22,7 +22,7 @@
 数据全部在本机计算：**不上传、不联网**，关掉页面就不留底稿。表格和结果不经过任何服务器。
 
 - 网页版：双击 `index.html` 即用，手机浏览器也能开
-- 桌面版：Electron 打包的 Windows / macOS / Linux 应用，断网可对账
+- 桌面版：Electron 打包的 Windows x64 应用，断网可对账
 - 一套代码，两种形态，对账口径完全一致
 
 > 这是一个辅助核对工具，只做归并和提示，**不能替代审计程序，也不作为审计证据**；结论以人工复核和原始凭证为准。
@@ -63,12 +63,12 @@
 
 ### 2. 桌面版（断网可用）
 
-从 [Releases](https://github.com/Lee2277-t/audit-reconciliation-desk/releases) 下载对应系统的安装包；没有安装包时也可以自己构建：
+从 [Releases](https://github.com/Lee2277-t/audit-reconciliation-desk/releases) 下载 Windows x64 安装包；没有安装包时也可以自己构建：
 
 ```bash
 pnpm install --frozen-lockfile
 pnpm start          # 开发态启动
-pnpm dist:win       # 或 dist:mac / dist:linux
+pnpm dist:win
 ```
 
 产物在 `release/`。Windows 的 `打开对账工具.bat` 也可以直接拉起本地服务。
@@ -123,12 +123,10 @@ pnpm test           # = node tests/run-all.cjs
 
 | 系统 | 构建目标 | 兼容范围 |
 |---|---|---|
-| Windows | x64 / ARM64；安装程序、免安装 exe | Windows 10 / 11 |
-| macOS | Intel x64 / Apple Silicon；dmg、zip | macOS 13+ |
-| Linux | x64 / ARM64；AppImage、deb | 仍受 Chromium 与发行版维护的系统 |
+| Windows | x64；安装程序、免安装 exe | Windows 10 / 11 |
 | 手机 | 网页 | 新版 Safari / Chrome，表格大时建议用电脑 |
 
-兼容范围来自 Electron 45 的固定目标，实测结果另行记录。构建应在对应系统上进行；macOS 的签名与公证必须在 macOS 完成。
+兼容范围来自 Electron 45 的固定目标，实测结果另行记录。当前仅提供 Windows x64 构建；macOS / Linux 请使用网页版，或按 `pnpm dist:mac` / `dist:linux` 自行构建。
 
 ## 许可
 
@@ -144,7 +142,7 @@ MIT，见 [LICENSE](LICENSE)。第三方组件许可见 [第三方许可.txt](�
 **Bilateral reconciliation for receivables and payables.** Import two ledgers, match them per counterparty, and review the net difference — all computed locally in the browser.
 
 - No upload, no network requests, no server. Closing the page discards the data.
-- Runs as a single-page web app (`index.html`, no framework) and as an Electron desktop app on Windows, macOS and Linux.
+- Runs as a single-page web app (`index.html`, no framework) and as a Windows x64 Electron desktop app.
 - Excel import by drag-and-drop or pasted columns; automatic direction detection; per-sheet selection; tolerance-based write-off with near-miss suggestions; net amount, aging buckets, multi-currency and multi-entity handling; Excel/PDF export with an audit-trail sheet; result snapshots and export checksums.
 
 The net amount is a difference for prioritising and preparing confirmations — **it does not mean the two balances may be offset**; that depends on contracts and reporting policy. The tool only aggregates and flags; it is not a substitute for audit procedures or audit evidence.
