@@ -25,10 +25,21 @@
     "productName": "审计双边对账工具",
     "executableName": "audit-recon",
     "asar": true,
-    "directories": { "output": "release" },
-    "files": ["desktop/main.cjs", "desktop/app/**/*", "package.json"],
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "desktop/main.cjs",
+      "desktop/app/**/*",
+      "package.json"
+    ],
     "artifactName": "audit-recon-${version}-${os}-${arch}.${ext}",
-    "win": { "target": ["nsis", "portable"] },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
     "nsis": {
       "oneClick": false,
       "perMachine": false,
@@ -37,8 +48,28 @@
       "shortcutName": "审计双边对账工具",
       "artifactName": "audit-recon-${version}-windows-${arch}-setup.${ext}"
     },
-    "portable": { "artifactName": "audit-recon-${version}-windows-${arch}-portable.${ext}" },
-    "mac": { "category": "public.app-category.finance", "target": ["dmg", "zip"] },
-    "linux": { "category": "Office", "target": ["AppImage", "deb"], "maintainer": "Audit Reconciliation Desk" }
-  }
+    "portable": {
+      "artifactName": "audit-recon-${version}-windows-${arch}-portable.${ext}"
+    },
+    "mac": {
+      "category": "public.app-category.finance",
+      "target": [
+        "dmg",
+        "zip"
+      ]
+    },
+    "linux": {
+      "category": "Office",
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "maintainer": "Audit Reconciliation Desk"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lee2277-t/audit-reconciliation-desk.git"
+  },
+  "license": "MIT"
 }
