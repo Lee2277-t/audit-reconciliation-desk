@@ -17,7 +17,7 @@
     "dist:linux": "node scripts/prepare-desktop.cjs && electron-builder --linux --x64 --arm64 --publish never"
   },
   "devDependencies": {
-    "electron": "45.1.0",
+    "electron": "45.6.1",
     "electron-builder": "26.18.0"
   },
   "build": {
