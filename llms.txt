@@ -1,0 +1,9 @@
+# audit-reconciliation-desk
+
+> Offline receivable/payable bilateral net-balance reconciliation tool (single-page browser app + Windows portable desktop app). Matches counterparties across AR/AP ledgers with tolerance write-offs, discrepancy classification, and workpaper export — all data stays local.
+
+## Usage
+
+- Live demo: https://lee2277-t.github.io/audit-reconciliation-desk/
+- Desktop release: https://github.com/Lee2277-t/audit-reconciliation-desk/releases/tag/v1.0.1
+- Offline bundle: included in `audit-toolbox-v1.2.zip`
